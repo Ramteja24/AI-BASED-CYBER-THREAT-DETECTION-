@@ -84,7 +84,3 @@ Preprocessing includes normalization, feature extraction, and dataset balancing.
 - **Ramteja Reddy Boggala** — Project Lead, AI/ML and Backend
 - **Vooranduru Sujan Venkat** — Cybersecurity
 - **Devendra Shendkar** — Frontend Development
-
-## License
-
-MIT License
