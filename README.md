@@ -1,128 +1,91 @@
-**AI-Based Cyber Threat Detection**
+# AI-Based Cyber Threat Detection System
 
-**📌 Project Overview**
+\<p align="center">
+&#x20; \<img src="assets/cyber-security-banner.gif" alt="AI Cyber Threat Detection" width="100%" />
+\</p>
 
-This project focuses on developing an AI-powered Cyber Threat Detection System that analyzes network traffic in real-time, detects anomalies, and classifies potential cyber threats using machine learning techniques.
+\<p align="center">
+&#x20; AI-powered network security monitoring and intelligent threat detection.
+\</p>
 
-With the growing number of cyberattacks like Brute Force, SQL Injection, XSS, and DDoS, traditional rule-based systems are often insufficient. Our system leverages AI and ML models to detect both known and unknown (zero-day) attacks with high accuracy.
+\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white))   ![React]\([https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB))   ![Node.js]\([https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white))   ![MongoDB]\([https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white))   ![Machine Learning]\([https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)) \</p>
 
-This project was developed as part of my Final Year Software Development Project (SDP).
+## Overview
 
-**🎯 Objectives**
+An AI-powered cybersecurity system designed to analyze network activities, detect suspicious behavior, and identify potential cyber threats using Machine Learning and Deep Learning techniques.
 
-🔎 Detect and classify cyber threats in real-time using AI models
+The system focuses on detecting attacks such as Brute Force, SQL Injection (SQLi), and Cross-Site Scripting (XSS), with a web-based dashboard for monitoring and threat visualization.
 
-📡 Automate network traffic analysis to identify malicious behavior
+Developed as part of the Final Year Software Development Project (SDP).
 
-🧠 Implement anomaly detection for unusual patterns not caught by static rules
+## Key Features
 
-📊 Provide an admin dashboard for monitoring, visualization, and alerts
+- AI/ML-based threat detection and classification.
+- Detection of Brute Force, SQL Injection, and XSS attacks.
+- LSTM-based behavioral analysis.
+- Suspicious activity monitoring and threat logging.
+- Web-based dashboard with real-time visualizations.
+- Hybrid rule-based and machine learning detection.
 
-🛡️ Enable proactive defense against common attack vectors
+## System Architecture
 
-**⚙️ System Architecture**
+```mermaid
+flowchart TD
+    A[Network Traffic and Logs] --> B[Data Preprocessing]
+    B --> C[AI / ML Detection Engine]
+    C --> D[Threat Classification]
+    D --> E[Alerts and Threat Logging]
+    E --> F[Admin Dashboard]
+    B <--> G[(MongoDB Atlas)]
+    D <--> G
+```
 
-**1. Data Collection Layer**
+## Technology Stack
 
-Captures network traffic logs, IP addresses, login attempts, and requests
+| Component       | Technologies                     |
+| --------------- | -------------------------------- |
+| Frontend        | React.js                         |
+| Backend         | Node.js, Express.js              |
+| AI/ML           | Python, TensorFlow, Scikit-learn |
+| Data Processing | Pandas, NumPy                    |
+| Database        | MongoDB Atlas                    |
+| Deployment      | Render                           |
 
-Stores structured data for analysis
+## Dataset
 
-**2. Preprocessing Layer**
+- NSL-KDD
+- CICIDS2017
+- Custom security log data
 
-Cleans and normalizes data
+Data preprocessing includes normalization, feature extraction, and dataset balancing.
 
-Extracts features like request frequency, payload patterns, session duration, protocol type
+## Results
 
-**3. AI/ML Detection Engine**
+- Successfully tested SQL Injection and XSS detection.
+- Implemented LSTM-based detection for suspicious activity.
+- Achieved an S Grade in final-year project evaluation.
+- Developed a dashboard for security monitoring and threat visualization.
 
-Uses Supervised and Unsupervised ML models (Random Forest, SVM, Neural Networks)
+## Dashboard Preview
 
-Implements anomaly detection for unknown attack patterns
+\<p align="center">
+&#x20; \<img src="assets/dashboard-overview\.png" alt="Security Dashboard" width="90%" />
+\</p>
 
-Detects threats such as Brute Force, SQL Injection, XSS, and DDoS
+## Future Improvements
 
-**4. Response & Alerting Layer**
+- Advanced anomaly detection.
+- SIEM integration.
+- Automated threat intelligence.
+- Cloud-based deployment.
+- IoT security monitoring.
 
-Generates real-time alerts for admins
+## Contributors
 
-Blocks malicious IP addresses automatically
+- **Ramteja Reddy Boggala** — Project Lead, AI/ML and Backend
+- **Vooranduru Sujan Venkat** — Cybersecurity
+- **Devendra Shendkar** — Frontend Development
 
-Logs detected threats for further analysis
+## License
 
-**5. Dashboard (Frontend)**
-
-Built with React/Next.js + TailwindCSS
-
-Provides visualizations for threat statistics, attack breakdown, and real-time monitoring
-
-**🛠️ Tech Stack**
-
-Frontend: React.js / Next.js, TailwindCSS
-
-Backend: Node.js, Express.js
-
-Database: MongoDB / PostgreSQL
-
-AI/ML Models: Python (Scikit-learn, TensorFlow/Keras, Pandas, NumPy)
-
-Visualization: Chart.js / D3.js / Recharts
-
-Security: Secure APIs, SSL/TLS, Firewall rules
-
-Hosting: Heroku / Vercel / Self-hosted server
-
-**📊 Features**
-
-✔️ Real-time threat detection with AI models
-
-✔️ Automatic malicious IP blocking
-
-✔️ Visualization dashboard for monitoring
-
-✔️ Threat classification (SQLi, XSS, brute force, etc.)
-
-✔️ Admin alerts & notifications
-
-✔️ Scalable and modular design
-
-**🔬 Dataset**
-
-Datasets Used: NSL-KDD, CICIDS2017, and custom log data
-
-Preprocessing: Extracted features like packet size, protocol, request rate, session time
-
-Balanced Dataset: Applied sampling techniques to handle class imbalance
-
-**🚀 Results**
-
-✅ Achieved 85–95% accuracy depending on attack type
-
-✅ Successfully detected SQL Injection & XSS payloads using NLP-based payload analysis
-
-✅ Reduced false positives with anomaly detection
-
-✅ Provided real-time visualization of threats through an admin dashboard
-
-**📌 Future Enhancements**
-
-🔗 Integration with SIEM tools for enterprise deployment
-
-🤖 Use of Deep Reinforcement Learning for adaptive defense
-
-🌐 Extend coverage to IoT network attacks
-
-☁️ Deploy on cloud platforms for large-scale traffic monitoring
-
-
-**👨‍💻 Contributors**
-
-**Ramteja Reddy Boggala** – Project Lead, AI/ML & Backend
-
-**Vooranduru Sujan Venkat** – Cyber Security
-
-**Devendra Shendkar** – Frontend
-
-**📜 License**
-
-This project is licensed under the MIT License – free to use and modify for academic or research purposes.
+MIT License
